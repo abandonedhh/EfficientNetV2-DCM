@@ -1,0 +1,7 @@
+# Python 3.9. Install a matched torch/torchvision pair first (see README).
+torch>=1.11.0
+torchvision>=0.12.0
+timm==0.9.16
+numpy==1.25.0
+Pillow==10.4.0
+matplotlib==3.7.5

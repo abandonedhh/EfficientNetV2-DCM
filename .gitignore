@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local images, experiment outputs and model weights
+/data/
+/runs/
+/evaluation_results/
+*.pth
+*.pt
+*.safetensors
